@@ -1,7 +1,7 @@
 {
     "name": "opencontent/openpa_agenda-ls",
-    "description": "OpenContent OpenPA Agenda",
-    "type": "ezpublish-legacy-extension",
+    "description": "OpenContent OpenPA Agenda Official Community Project: usable with Exponential 6 after review; not yet in the App Store.",
+    "type": "exponential-extension",
     "authors": [        
         {
             "name": "OpenContent",
@@ -11,6 +11,7 @@
     "license": "GPL-2.0",    
     "minimum-stability": "dev",    
     "extra": {
+        "exponential": { "status": "community" },
         "ezpublish-legacy-extension-name": "openpa_agenda"
     }
 }
